@@ -1,4 +1,4 @@
-Welcome to the moneybags project wiki!
+Welcome to the MoneyB.A.G.$. project wiki!
 
 Our project is centered around travel in the great United States of America. The goal of our project is to have an application that allows travelers to do the following:
 
